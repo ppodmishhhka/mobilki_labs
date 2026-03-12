@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#55abdc"
+    tools:context=".MainActivityLab3">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="92dp"
+        android:text="@string/back_button"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/headerTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/level_selection"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/btnBack"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnBack" />
+
+    <TextView
+        android:id="@+id/infoTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/default_info_text"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/b17"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/b1" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl1" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/btnBack" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/b2" app:layout_constraintHorizontal_chainStyle="spread" />
+    <Button android:id="@+id/b2" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl2" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b1" app:layout_constraintStart_toEndOf="@id/b1" app:layout_constraintEnd_toStartOf="@+id/b3" />
+    <Button android:id="@+id/b3" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl3" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b1" app:layout_constraintStart_toEndOf="@id/b2" app:layout_constraintEnd_toStartOf="@+id/b4" />
+    <Button android:id="@+id/b4" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl4" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b1" app:layout_constraintStart_toEndOf="@id/b3" app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/b5" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl5" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/b1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/b6" app:layout_constraintHorizontal_chainStyle="spread" />
+    <Button android:id="@+id/b6" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl6" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b5" app:layout_constraintStart_toEndOf="@id/b5" app:layout_constraintEnd_toStartOf="@+id/b7" />
+    <Button android:id="@+id/b7" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl7" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b5" app:layout_constraintStart_toEndOf="@id/b6" app:layout_constraintEnd_toStartOf="@+id/b8" />
+    <Button android:id="@+id/b8" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl8" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b5" app:layout_constraintStart_toEndOf="@id/b7" app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/b9" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl9" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/b5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/b10" app:layout_constraintHorizontal_chainStyle="spread" />
+    <Button android:id="@+id/b10" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl10" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b9" app:layout_constraintStart_toEndOf="@id/b9" app:layout_constraintEnd_toStartOf="@+id/b11" />
+    <Button android:id="@+id/b11" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl11" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b9" app:layout_constraintStart_toEndOf="@id/b10" app:layout_constraintEnd_toStartOf="@+id/b12" />
+    <Button android:id="@+id/b12" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl12" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b9" app:layout_constraintStart_toEndOf="@id/b11" app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/b13" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl13" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/b9" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/b14" app:layout_constraintHorizontal_chainStyle="spread" />
+    <Button android:id="@+id/b14" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl14" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b13" app:layout_constraintStart_toEndOf="@id/b13" app:layout_constraintEnd_toStartOf="@+id/b15" />
+    <Button android:id="@+id/b15" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl15" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b13" app:layout_constraintStart_toEndOf="@id/b14" app:layout_constraintEnd_toStartOf="@+id/b16" />
+    <Button android:id="@+id/b16" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl16" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b13" app:layout_constraintStart_toEndOf="@id/b15" app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/b17" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl17" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/b13" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@+id/b18" app:layout_constraintHorizontal_chainStyle="spread" />
+    <Button android:id="@+id/b18" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl18" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b17" app:layout_constraintStart_toEndOf="@id/b17" app:layout_constraintEnd_toStartOf="@+id/b19" />
+    <Button android:id="@+id/b19" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl19" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b17" app:layout_constraintStart_toEndOf="@id/b18" app:layout_constraintEnd_toStartOf="@+id/b20" />
+    <Button android:id="@+id/b20" android:layout_width="80dp" android:layout_height="80dp" android:text="@string/lvl20" android:textSize="18sp" android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/b17" app:layout_constraintStart_toEndOf="@id/b19" app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

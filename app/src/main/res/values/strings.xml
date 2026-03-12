@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Лабораторная 4</string>
+    <string name="back_button">Назад</string>
+    <string name="level_selection">Выбор уровня</string>
+    <string name="default_info_text">Выберите уровень кнопками выше</string>
+    <string name="level_prefix">Выбран уровень: </string>
+
+    <string name="lvl1">1</string><string name="lvl2">2</string><string name="lvl3">3</string><string name="lvl4">4</string>
+    <string name="lvl5">5</string><string name="lvl6">6</string><string name="lvl7">7</string><string name="lvl8">8</string>
+    <string name="lvl9">9</string><string name="lvl10">10</string><string name="lvl11">11</string><string name="lvl12">12</string>
+    <string name="lvl13">13</string><string name="lvl14">14</string><string name="lvl15">15</string><string name="lvl16">16</string>
+    <string name="lvl17">17</string><string name="lvl18">18</string><string name="lvl19">19</string><string name="lvl20">20</string>
+
+    <string name="menu_add">Добавить компонент</string>
+    <string name="menu_clear">Очистить область</string>
+    <string name="menu_exit">Выход</string>
+    <string name="toast_added">Элемент добавлен</string>
+    <string name="toast_cleared">Область очищена</string>
+    <string name="toast_back">Возврат назад...</string>
+    <string name="dynamic_element_text">Новый элемент №</string>
+
+    <string name="ctx_color_red">Цвет: Красный</string>
+    <string name="ctx_color_green">Цвет: Зеленый</string>
+</resources>
